@@ -22,5 +22,9 @@ tooth, brain, skeleton, anchor, compass, map, treasure, flag, sword, shield, bow
 snowflake, sandcastle, campfire, fireworks, birthday, wedding, spaceship, alien, planet, comet,
 satellite, waterfall, cave, bridge, swing, slide, seesaw, carousel, roller coaster, ferris wheel,
 hamburger, hot dog, french fries, milkshake, toaster, fridge, oven, microwave, kettle, fork, spoon,
-knife, plate, cup, bottle, jar, basket, suitcase, magnet, battery, light bulb, rocket ship, parachute
+knife, plate, cup, bottle, jar, basket, suitcase, magnet, battery, light bulb, rocket ship, parachute,
+strawberry, pear, corn, broccoli, pancake, pretzel, coconut, crocodile, hedgehog, flamingo, dolphin,
+squirrel, parrot, worm, caterpillar, seahorse, peacock, hammer, broom, paintbrush, hourglass,
+telescope, mailbox, traffic light, bow tie, glove, button, crayon, sled, bench, fountain, pyramid,
+ambulance, fire truck, iceberg, lightning, nest, bone
 `.split(',').map((w) => w.trim()).filter(Boolean).filter((w, i, all) => all.indexOf(w) === i);
